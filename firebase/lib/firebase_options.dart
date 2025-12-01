@@ -41,48 +41,46 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyAb8y40K0DpkWaZcE_O8UJYTNT9MYZx508',
-    appId: '1:195180726520:web:b431eebdad61964eea930d',
-    messagingSenderId: '195180726520',
-    projectId: 'livenotes-75dad',
-    authDomain: 'livenotes-75dad.firebaseapp.com',
-    storageBucket: 'livenotes-75dad.firebasestorage.app',
-    measurementId: 'G-SEY11W8MWN',
+    apiKey: 'AIzaSyBjW_5uYEHc8Fs2KNjiymmpoJx8J7Y5Ys4',
+    appId: '1:627727910556:web:8945bf870ff3d8d6bd0f59',
+    messagingSenderId: '627727910556',
+    projectId: 'livenotes-3485d',
+    authDomain: 'livenotes-3485d.firebaseapp.com',
+    storageBucket: 'livenotes-3485d.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDgfsBkfRCC_qFqo7KHHAzrNTtxIXnhOno',
-    appId: '1:195180726520:android:f0c339f38edb447dea930d',
-    messagingSenderId: '195180726520',
-    projectId: 'livenotes-75dad',
-    storageBucket: 'livenotes-75dad.firebasestorage.app',
+    apiKey: 'AIzaSyArUX486Zoqe-jha2vaSJTekJHES5EdM5s',
+    appId: '1:627727910556:android:8e2aa6924f824fdabd0f59',
+    messagingSenderId: '627727910556',
+    projectId: 'livenotes-3485d',
+    storageBucket: 'livenotes-3485d.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCUigkriV14KpWEX0_kp_a0dHDI_K2xQeg',
-    appId: '1:195180726520:ios:e0a5501b5ec35c17ea930d',
-    messagingSenderId: '195180726520',
-    projectId: 'livenotes-75dad',
-    storageBucket: 'livenotes-75dad.firebasestorage.app',
-    iosBundleId: 'com.example.firebase',
+    apiKey: 'AIzaSyAPNsuX_aMFN8gHzTayhcHVs7cy3F8NgXY',
+    appId: '1:627727910556:ios:4f2a8b7e186efee7bd0f59',
+    messagingSenderId: '627727910556',
+    projectId: 'livenotes-3485d',
+    storageBucket: 'livenotes-3485d.firebasestorage.app',
+    iosBundleId: 'com.example.liveNotes',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyCUigkriV14KpWEX0_kp_a0dHDI_K2xQeg',
-    appId: '1:195180726520:ios:e0a5501b5ec35c17ea930d',
-    messagingSenderId: '195180726520',
-    projectId: 'livenotes-75dad',
-    storageBucket: 'livenotes-75dad.firebasestorage.app',
-    iosBundleId: 'com.example.firebase',
+    apiKey: 'AIzaSyAPNsuX_aMFN8gHzTayhcHVs7cy3F8NgXY',
+    appId: '1:627727910556:ios:4f2a8b7e186efee7bd0f59',
+    messagingSenderId: '627727910556',
+    projectId: 'livenotes-3485d',
+    storageBucket: 'livenotes-3485d.firebasestorage.app',
+    iosBundleId: 'com.example.liveNotes',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyAb8y40K0DpkWaZcE_O8UJYTNT9MYZx508',
-    appId: '1:195180726520:web:8e6ec2d1bbf5e356ea930d',
-    messagingSenderId: '195180726520',
-    projectId: 'livenotes-75dad',
-    authDomain: 'livenotes-75dad.firebaseapp.com',
-    storageBucket: 'livenotes-75dad.firebasestorage.app',
-    measurementId: 'G-PTM0KJLFD6',
+    apiKey: 'AIzaSyBjW_5uYEHc8Fs2KNjiymmpoJx8J7Y5Ys4',
+    appId: '1:627727910556:web:b76e7252fa0280c0bd0f59',
+    messagingSenderId: '627727910556',
+    projectId: 'livenotes-3485d',
+    authDomain: 'livenotes-3485d.firebaseapp.com',
+    storageBucket: 'livenotes-3485d.firebasestorage.app',
   );
 }
